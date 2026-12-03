@@ -6,7 +6,7 @@ set -euo pipefail
 
 if [ "$#" -eq 0 ]; then
   echo "usage: summarize.sh FILE..." >&2
-  exit 2
+  exit 1
 fi
 
 grand=0
