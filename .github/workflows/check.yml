@@ -13,3 +13,7 @@ jobs:
 
       - name: Run the tests
         run: bash tests/run.sh
+
+      - name: Broken on purpose
+        uses: actions/checkout@v4
+        run: echo "hello"
